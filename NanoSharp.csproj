@@ -21,7 +21,7 @@
 
   <ItemGroup>
     <PackageReference Include="MathNet.Numerics" Version="4.7.0" />
-    <PackageReference Include="YamlDotNet" Version="6.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
